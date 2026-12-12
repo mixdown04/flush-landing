@@ -1,16 +1,11 @@
 {
   "cleanUrls": true,
+  "redirects": [
+    { "source": "/compare", "destination": "/", "permanent": false },
+    { "source": "/compare/:slug", "destination": "/", "permanent": false },
+    { "source": "/stock", "destination": "/", "permanent": false }
+  ],
   "rewrites": [
-    {
-      "source": "/",
-      "has": [
-        {
-          "type": "host",
-          "value": "(www\\.)?flushapp\\.com"
-        }
-      ],
-      "destination": "/stock"
-    },
     {
       "source": "/equity-update/:token",
       "destination": "/equity-update"
