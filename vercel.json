@@ -1,9 +1,32 @@
 {
   "cleanUrls": true,
   "redirects": [
-    { "source": "/compare", "destination": "/", "permanent": false },
-    { "source": "/compare/:slug", "destination": "/", "permanent": false },
-    { "source": "/stock", "destination": "/", "permanent": false }
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "(www\\.)?flush\\.cash"
+        }
+      ],
+      "destination": "https://www.flushapp.com/:path*",
+      "permanent": false
+    },
+    {
+      "source": "/compare",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/compare/:slug",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/stock",
+      "destination": "/",
+      "permanent": false
+    }
   ],
   "rewrites": [
     {
