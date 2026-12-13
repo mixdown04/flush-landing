@@ -6,7 +6,18 @@
       "has": [
         {
           "type": "host",
-          "value": "(www\\.)?flush\\.cash"
+          "value": "flush.cash"
+        }
+      ],
+      "destination": "https://www.flushapp.com/:path*",
+      "permanent": false
+    },
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.flush.cash"
         }
       ],
       "destination": "https://www.flushapp.com/:path*",
