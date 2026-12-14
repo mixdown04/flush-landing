@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>if(/(^|\.)flush\.cash$/.test(location.hostname)){location.replace("https://www.flushapp.com"+location.pathname+location.search);}</script>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Why we deleted most of our product · Flush</title>
+<meta name="description" content="Flush was bookkeeping software. Now it tracks the stock you hold in private companies. Here is what happened and why.">
+<meta property="og:title" content="Why we deleted most of our product">
+<meta property="og:description" content="Flush was bookkeeping software. Now it tracks the stock you hold in private companies. Here is what happened and why.">
+<meta property="og:image" content="https://flushapp.com/og-stock.png">
+<meta property="og:url" content="https://flushapp.com/manifesto">
+<meta property="og:type" content="article">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Why we deleted most of our product">
+<meta name="twitter:description" content="Flush was bookkeeping software. Now it tracks the stock you hold in private companies. Here is what happened and why.">
+<meta name="twitter:image" content="https://flushapp.com/og-stock.png">
+<link rel="canonical" href="https://www.flushapp.com/manifesto">
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+:root{
+--bg:#fafaf9;--surface:#fff;--border:#e8e8e6;--border-subtle:#f0f0ee;
+--text-primary:#0f0f0e;--text-secondary:#6b6b68;--text-tertiary:#a8a8a4;
+--accent:#a3e635;--accent-muted:#f0fce8;
+--mono:'Geist Mono',monospace;
+}
+html{scroll-behavior:smooth}
+body{font-family:var(--mono);background:var(--bg);color:var(--text-primary);line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+
+nav{display:flex;align-items:center;justify-content:space-between;padding:20px 40px;max-width:1280px;margin:0 auto;gap:16px;flex-wrap:wrap}
+.nav-logo{display:flex;align-items:center;gap:9px;text-decoration:none}
+.nav-logo-name{font-size:19px;font-weight:600;letter-spacing:-0.04em}
+.nav-logo-tm{font-size:8px;vertical-align:super;font-weight:400;color:var(--text-tertiary)}
+.nav-right{display:flex;align-items:center;gap:20px;flex-wrap:wrap}
+.nav-free{font-size:11px;color:var(--text-tertiary);letter-spacing:0.04em}
+.nav-cta{font-size:12px;font-weight:500;text-decoration:none;background:var(--text-primary);color:var(--bg);padding:9px 16px;border-radius:8px;white-space:nowrap}
+.nav-cta:hover{opacity:.85}
+
+.wrap{max-width:660px;margin:0 auto;padding:56px 24px 40px}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:10px;letter-spacing:0.14em;text-transform:uppercase;color:var(--text-tertiary);margin-bottom:22px}
+.eyebrow-dot{width:5px;height:5px;border-radius:50%;background:var(--accent)}
+h1{font-size:clamp(30px,5.2vw,44px);font-weight:500;letter-spacing:-0.045em;line-height:1.1;margin-bottom:20px;text-wrap:balance}
+.standfirst{font-size:16px;font-weight:300;color:var(--text-secondary);line-height:1.75;margin-bottom:40px;text-wrap:pretty}
+.rule{height:1px;background:var(--border);margin:40px 0}
+
+h2{font-size:17px;font-weight:600;letter-spacing:-0.03em;margin:44px 0 14px;line-height:1.3}
+p{font-size:14.5px;font-weight:300;color:var(--text-secondary);line-height:1.85;margin-bottom:18px;text-wrap:pretty}
+p strong{font-weight:500;color:var(--text-primary)}
+
+.questions{list-style:none;margin:4px 0 22px;padding:0}
+.questions li{font-size:15px;font-weight:400;color:var(--text-primary);line-height:1.7;padding:11px 0 11px 22px;border-bottom:1px solid var(--border-subtle);position:relative}
+.questions li:last-child{border-bottom:0}
+.questions li::before{content:'';position:absolute;left:4px;top:21px;width:5px;height:5px;border-radius:50%;background:var(--accent)}
+
+.pull{background:var(--text-primary);color:#fff;border-radius:14px;padding:30px 32px;margin:34px 0}
+.pull p{color:rgba(255,255,255,0.72);font-size:14.5px;margin:0}
+.pull p strong{color:#fff;font-weight:500}
+
+.signoff{margin-top:48px;padding-top:28px;border-top:1px solid var(--border)}
+.signoff .name{font-size:14px;font-weight:500;color:var(--text-primary);margin-bottom:2px}
+.signoff .role{font-size:12px;color:var(--text-tertiary);line-height:1.7}
+
+.end-cta{background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:28px 30px;margin-top:40px;text-align:center}
+.end-cta-h{font-size:16px;font-weight:500;letter-spacing:-0.03em;margin-bottom:8px}
+.end-cta-s{font-size:13px;font-weight:300;color:var(--text-secondary);margin-bottom:18px}
+.end-cta-btn{display:inline-block;font-size:13px;font-weight:500;text-decoration:none;background:var(--text-primary);color:var(--bg);padding:12px 22px;border-radius:9px}
+.end-cta-btn:hover{opacity:.85}
+.end-cta-note{font-size:11px;color:var(--text-tertiary);margin-top:12px}
+
+footer{border-top:1px solid var(--border);margin-top:64px;padding:28px 40px 40px;max-width:1080px;margin-left:auto;margin-right:auto}
+.foot-row{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:12px;color:var(--text-tertiary)}
+.foot-links{display:flex;gap:18px}
+.foot-links a{text-decoration:none}
+.foot-links a:hover{color:var(--text-secondary)}
+.foot-fine{font-size:10.5px;color:var(--text-tertiary);line-height:1.7;margin-top:16px}
+
+@media(max-width:640px){
+  nav{padding:16px 20px}
+  .nav-free{display:none}
+  .wrap{padding:36px 20px 32px}
+  .pull{padding:24px 22px}
+  footer{padding:24px 20px 36px}
+}
+</style>
+</head>
+<body>
+
+<nav>
+<a class="nav-logo" href="/">
+<svg width="22" height="14" viewBox="0 0 56 32" fill="none"><path d="M2 22 L8 22 L11 10 L15 26 L19 14 L22 20 L26 6 L30 26 L34 16 L37 22 L54 22" stroke="#0f0f0e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+<span class="nav-logo-name">flush<span class="nav-logo-tm">TM</span></span>
+</a>
+<div class="nav-right">
+<span class="nav-free">Free · No credit card</span>
+<a class="nav-cta" href="https://app.flush.cash">Start tracking free →</a>
+</div>
+</nav>
+
+<div class="wrap">
+
+<div class="eyebrow"><span class="eyebrow-dot"></span>December 2026</div>
+
+<h1>Nobody knows what their stock is worth</h1>
+
+<p class="standfirst">I spent most of this year building bookkeeping software. Last week I deleted almost all of it. Here is what happened and why.</p>
+
+<div class="rule"></div>
+
+<h2>What Flush used to be</h2>
+
+<p>Flush started as a replacement for QuickBooks, aimed at fractional executives, consultants, and founders with lumpy income. Bank feeds, invoices, expense coding, tax reserves, reports. Twenty nine dollars a month, everything included.</p>
+
+<p>It worked, technically. People signed up, created one invoice, and never came back.</p>
+
+<p>That is not a marketing problem. That is the product telling you something, and it took me far too long to listen. Bookkeeping is already solved for most people. The ones it is not solved for are locked into something they will never leave. Mercury gives half of it away for free. QuickBooks owns the accountant. We had built a better mousetrap in a market that had stopped buying mousetraps.</p>
+
+<h2>The one screen I kept opening</h2>
+
+<p>I am an angel investor and an advisor. I hold a SAFE in a tequila brand, advisory shares in a startup, and a handful of other positions I would have to dig through old email to describe accurately.</p>
+
+<p>While I was building all that bookkeeping machinery, the only screen in my own product I opened voluntarily was the equity tracker. Not because it was good. Because it was the only place my own stock existed in one list.</p>
+
+<p><strong>That is the whole insight.</strong> I built a financial platform, and the part I actually used was the part answering a question nobody else was answering for me.</p>
+
+<h2>Cap table software is not for you</h2>
+
+<p>Carta and Pulley are good products. They are not your products. They are built for the company issuing the stock: the board, the lawyers, the 409A valuation. You get a login to a system that exists to serve someone else's compliance.</p>
+
+<p>If you are the one holding equity, your real records are a PDF from 2023 in a folder you cannot remember naming, a DocuSign confirmation, and a number you half remember from an offer letter.</p>
+
+<h2>Three questions</h2>
+
+<p>Anyone holding stock in a private company should be able to answer three questions on demand:</p>
+
+<ul class="questions">
+<li>What is it worth right now?</li>
+<li>What would it cost me to buy it?</li>
+<li>When does it expire?</li>
+</ul>
+
+<p>Almost nobody can answer all three. Most people cannot answer any of them.</p>
+
+<h2>The third one is the expensive one</h2>
+
+<p>The first two cost you clarity. The third costs you money.</p>
+
+<div class="pull">
+<p>Most option grants give you a window after you leave a company, commonly ninety days, to exercise or lose them. Miss the date and the stock is gone. Not reduced. <strong>Gone.</strong> People walk away from life changing sums because nobody sent them a reminder, and the date was on page four of a document they signed years ago.</p>
+</div>
+
+<p>A calendar entry would have saved them. That is the entire product.</p>
+
+<h2>What Flush is now</h2>
+
+<p>Flush tracks the stock you hold in private companies. Options, grants, shares, SAFEs, and checks you wrote yourself. What it is worth, what it would cost to exercise, what you would keep after taxes, and how many days you have left.</p>
+
+<p>That is all. There is no bank feed. There are no invoices. There are no reports. We removed eleven screens and thirty six thousand lines of code to get here, and the product is better for it.</p>
+
+<h2>Why it is free</h2>
+
+<p>Because I do not yet know what it is worth to you, and charging before you know is how you end up with a pricing page and no business.</p>
+
+<p>It stays free until it is obviously worth paying for. If that day comes, you will hear it from me directly, not from a declined card.</p>
+
+<h2>What I would tell myself in May</h2>
+
+<p>Build the thing you keep opening.</p>
+
+<p>I had the answer sitting inside my own product for months and could not see it, because I was busy defending a roadmap I had already announced to people. The pivot was not a flash of insight. It was finally admitting what the usage data had been saying since the summer.</p>
+
+<div class="signoff">
+<div class="name">Jason Weaver</div>
+<div class="role">Founder, Flush<br>Halo, LLC · Madison, Wisconsin</div>
+</div>
+
+<div class="end-cta">
+<div class="end-cta-h">Find out what your stock is worth</div>
+<div class="end-cta-s">Add your first company in about a minute.</div>
+<a class="end-cta-btn" href="https://app.flush.cash">Start tracking free →</a>
+<div class="end-cta-note">Free · No credit card required</div>
+</div>
+
+</div>
+
+<footer>
+<div class="foot-row">
+<div class="foot-copy">© 2026 Halo, LLC</div>
+<div class="foot-links">
+<a href="/">Home</a>
+<a href="/privacy">Privacy</a>
+<a href="/terms">Terms</a>
+<a href="/security">Security</a>
+</div>
+</div>
+<p class="foot-fine">Carta and Pulley are trademarks of their respective owners. Flush is not affiliated with, sponsored by, or endorsed by them. Flush provides tracking tools, not investment, legal, or tax advice. Option exercise windows vary by grant and by company: check your own documents.</p>
+</footer>
+
+</body>
+</html>
