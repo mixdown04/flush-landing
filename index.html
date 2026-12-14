@@ -41,6 +41,8 @@ nav{position:fixed;top:0;left:0;right:0;height:56px;background:rgba(250,250,249,
 .nav-logo-tm{font-size:7px;color:var(--text-tertiary);vertical-align:super}
 .nav-right{display:flex;align-items:center;gap:18px}
 .nav-free{font-size:11px;color:var(--text-tertiary)}
+.nav-link{font-size:12px;color:var(--text-secondary);text-decoration:none;letter-spacing:-0.01em}
+.nav-link:hover{color:var(--text-primary)}
 .nav-cta{font-size:12px;padding:8px 16px;border-radius:7px;background:var(--text-primary);color:#fff;text-decoration:none;letter-spacing:-0.01em}
 
 /* HERO */
@@ -194,12 +196,16 @@ section{padding:56px 24px}
 html{font-size:13px}
 nav{padding:0 20px}
 .nav-free{display:none}
+.nav-right{gap:12px}
+.nav-link{font-size:11px}
+.nav-cta{font-size:11px;padding:8px 10px;white-space:nowrap}
 .hero{padding:88px 22px 20px}
 }
 @media (prefers-reduced-motion:reduce){
 *{animation:none!important;transition:none!important}
 .reveal,.pos-row,.mock-alert{opacity:1;transform:none}
 }
+@media(max-width:359px){.nav-link{display:none}}
 </style>
 </head>
 <body>
@@ -210,6 +216,7 @@ nav{padding:0 20px}
 <span class="nav-logo-name">flush<span class="nav-logo-tm">TM</span></span>
 </a>
 <div class="nav-right">
+<a class="nav-link" href="/manifesto">Manifesto</a>
 <span class="nav-free">Free · No credit card</span>
 <a class="nav-cta" href="https://app.flush.cash">Start tracking free →</a>
 </div>
