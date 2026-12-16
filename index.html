@@ -93,23 +93,70 @@ section{padding:72px 40px;max-width:1080px;margin:0 auto}
 .mock-dot{width:9px;height:9px;border-radius:50%}
 .mock-url{margin-left:10px;font-size:10px;color:var(--text-tertiary);background:var(--bg);border-radius:5px;padding:3px 12px}
 .mock-body{padding:22px 24px 20px}
-.mock-total-lbl{font-size:9px;letter-spacing:0.09em;text-transform:uppercase;color:var(--text-tertiary);margin-bottom:6px}
-.mock-total{font-size:34px;font-weight:300;letter-spacing:-0.04em;font-variant-numeric:tabular-nums;margin-bottom:3px}
-.mock-total-sub{font-size:10px;color:var(--text-tertiary);margin-bottom:18px}
 .pos-row{display:flex;align-items:center;gap:12px;padding:11px 0;border-top:1px solid var(--border-subtle);opacity:0;transform:translateY(6px);transition:opacity 0.4s ease,transform 0.4s ease}
 .pos-row.in{opacity:1;transform:none}
-.pos-logo{width:30px;height:30px;border-radius:8px;flex-shrink:0;display:flex;align-items:center;justify-content:center;color:#fff;font-size:12px;font-weight:500}
-.pos-name{font-size:12px;font-weight:500;letter-spacing:-0.01em}
-.pos-sub{font-size:10px;color:var(--text-tertiary)}
-.pos-val{margin-left:auto;text-align:right}
-.pos-val-num{font-size:13px;font-weight:500;letter-spacing:-0.01em;font-variant-numeric:tabular-nums}
-.pos-val-sub{font-size:9px;color:var(--text-tertiary)}
 .mock-alert{display:flex;align-items:flex-start;gap:10px;background:var(--red-muted);border:1px solid #fde4e4;border-radius:9px;padding:11px 14px;margin-top:16px;opacity:0;transform:translateY(6px);transition:opacity 0.4s ease,transform 0.4s ease}
 .mock-alert.in{opacity:1;transform:none}
 .mock-alert-ico{font-size:13px;line-height:1.3}
 .mock-alert-title{font-size:11px;font-weight:600;letter-spacing:-0.01em}
 .mock-alert-sub{font-size:10px;color:var(--text-secondary)}
 .mock-alert-btn{margin-left:auto;align-self:center;font-size:9px;padding:5px 11px;border-radius:6px;background:var(--text-primary);color:#fff;border:none;white-space:nowrap}
+
+/* APP-FRAME MOCKUPS (mirrors the real product UI, fictional data) */
+.app-shell{display:flex;min-height:420px}
+.app-side{width:128px;border-right:1px solid var(--border-subtle);padding:14px 10px;flex-shrink:0}
+.as-logo{display:flex;align-items:center;gap:6px;margin:2px 4px 14px}
+.as-logo span{font-size:12px;font-weight:500;letter-spacing:-0.02em}
+.as-nav{font-size:10px;padding:6px 9px;border-radius:7px;color:var(--text-secondary);margin-bottom:2px}
+.as-nav.active{background:var(--bg);color:var(--text-primary);border:1px solid var(--border-subtle)}
+.app-main{flex:1;min-width:0;padding:14px 18px 16px;text-align:left}
+.app-top{display:flex;align-items:center;gap:8px;margin-bottom:14px}
+.app-title{font-size:13px;font-weight:600;letter-spacing:-0.01em}
+.ab-ghost{font-size:9px;padding:5px 10px;border-radius:7px;border:1px solid var(--border);background:var(--surface);color:var(--text-primary);font-family:var(--mono)}
+.ab-solid{font-size:9px;padding:5px 10px;border-radius:7px;border:none;background:var(--text-primary);color:#fff;font-family:var(--mono)}
+.hold-head{display:flex;align-items:center;gap:10px;margin-bottom:6px;flex-wrap:wrap}
+.hold-title{font-size:12px;font-weight:600}
+.hold-tabs{display:flex;gap:3px;background:var(--bg);border:1px solid var(--border-subtle);border-radius:8px;padding:3px}
+.ht{font-size:8.5px;padding:4px 9px;border-radius:6px;color:var(--text-secondary)}
+.ht span{color:var(--text-tertiary);margin-left:3px}
+.ht.active{background:var(--surface);border:1px solid var(--border);color:var(--text-primary)}
+.tbl-head,.hrow{display:grid;grid-template-columns:1.5fr 0.45fr 1.25fr 0.75fr 0.65fr;gap:10px;align-items:center}
+.tbl-head{font-size:8px;letter-spacing:0.07em;text-transform:uppercase;color:var(--text-tertiary);padding:8px 0 6px;border-bottom:1px solid var(--border-subtle)}
+.hrow{padding:10px 0;border-bottom:1px solid var(--border-subtle)}
+.hco{display:flex;align-items:center;gap:8px;min-width:0}
+.hlogo{width:26px;height:26px;border-radius:7px;flex-shrink:0;display:flex;align-items:center;justify-content:center;color:#fff;font-size:11px;font-weight:600}
+.hname{font-size:10.5px;font-weight:500;letter-spacing:-0.01em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.hsub{font-size:8.5px;color:var(--text-tertiary);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tbadge{font-size:8px;padding:3px 7px;border-radius:5px;background:var(--bg);border:1px solid var(--border-subtle);color:var(--text-secondary);width:fit-content}
+.hhold{font-size:8.5px;color:var(--text-tertiary);min-width:0}
+.hhold b{display:block;font-size:9.5px;color:var(--text-primary);font-weight:500;font-variant-numeric:tabular-nums;margin-bottom:2px}
+.hbar{height:3px;border-radius:2px;background:var(--border-subtle);overflow:hidden;margin:4px 0 3px}
+.hbar i{display:block;height:100%;background:var(--text-primary);border-radius:2px;width:0;transition:width 0.7s cubic-bezier(0.22,0.61,0.36,1)}
+.hval{font-size:10px;font-weight:500;text-align:right;font-variant-numeric:tabular-nums}
+.hval span{display:block;font-size:8px;color:var(--text-tertiary);font-weight:400}
+.schip{font-size:8px;padding:3px 8px;border-radius:10px;width:fit-content}
+.schip.vesting{background:#e8f0fe;color:#1d4ed8}
+.schip.vested{background:var(--accent-muted);color:#3a7d00}
+.schip.expiring{background:var(--red-muted);color:#b91c1c}
+.schip.held{background:var(--bg);border:1px solid var(--border-subtle);color:var(--text-secondary)}
+.mock-note{font-size:9px;color:var(--text-tertiary);text-align:center;margin-top:12px}
+
+/* SIM FRAME */
+.sim-head{font-size:10px;color:var(--text-secondary);margin-bottom:6px}
+.sim-head b{font-weight:500;color:var(--text-primary)}
+.sim-big{font-size:clamp(30px,3.2vw,42px);font-weight:300;letter-spacing:-0.04em;font-variant-numeric:tabular-nums;margin-bottom:12px}
+.sim-bar{height:8px;border-radius:4px;background:var(--border-subtle);overflow:hidden;margin-bottom:10px}
+.sim-bar i{display:block;height:100%;background:var(--accent);width:68%;border-radius:4px;transition:width 0.6s ease}
+.sim-legend{display:flex;gap:18px;font-size:9.5px;color:var(--text-secondary);flex-wrap:wrap;margin-bottom:18px}
+.sim-legend b{color:var(--text-primary);font-weight:500;font-variant-numeric:tabular-nums}
+.sim-dot{display:inline-block;width:7px;height:7px;border-radius:50%;margin-right:5px}
+.sim-fine{font-size:9px;color:var(--text-tertiary);margin-top:12px;line-height:1.6}
+@media (max-width:760px){
+.app-side{display:none}
+.tbl-head{display:none}
+.tbl-head,.hrow{grid-template-columns:1.6fr 1.1fr 0.8fr}
+.tbadge,.hval{display:none}
+}
 
 /* FEATURE QUARTET */
 .feat-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
@@ -129,14 +176,10 @@ section{padding:72px 40px;max-width:1080px;margin:0 auto}
 .story-chip{font-size:11px;padding:7px 14px;border-radius:20px;border:1px solid rgba(255,255,255,0.18);color:rgba(255,255,255,0.85)}
 
 /* EXIT SIMULATOR */
-.sim-card{background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:30px 32px;max-width:640px;margin:0 auto;box-shadow:0 2px 4px rgba(0,0,0,0.04),0 12px 36px rgba(0,0,0,0.06)}
 .sim-lbl{font-size:10px;letter-spacing:0.09em;text-transform:uppercase;color:var(--text-tertiary);margin-bottom:14px}
 .sim-chips{display:flex;gap:8px;margin-bottom:22px;flex-wrap:wrap}
 .sim-chip{font-size:12px;padding:8px 16px;border-radius:8px;border:1px solid var(--border);background:var(--bg);color:var(--text-secondary);transition:background 0.2s,color 0.2s,border-color 0.2s}
 .sim-chip.active{background:var(--text-primary);color:#fff;border-color:var(--text-primary)}
-.sim-out-lbl{font-size:10px;color:var(--text-tertiary);margin-bottom:5px}
-.sim-out{font-size:40px;font-weight:300;letter-spacing:-0.04em;font-variant-numeric:tabular-nums;margin-bottom:4px}
-.sim-out-sub{font-size:11px;color:var(--text-tertiary)}
 
 /* NOT CARTA */
 .carta-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:860px;margin:0 auto}
@@ -267,46 +310,78 @@ nav{padding:0 20px}
 <!-- PORTFOLIO MOCKUP -->
 <section id="portfolio">
 <div class="section-eyebrow reveal">Your whole portfolio, one page</div>
-<h2 class="section-headline reveal">Every company. Every share.<br>One number.</h2>
-<p class="section-body reveal">Add the stock you hold in any private company. Flush turns it into a living portfolio: current value from the latest round, what it costs to buy, and every date that matters.</p>
-<div class="mock-frame reveal" id="mockFrame">
+<h2 class="section-headline reveal">Every company. Every share.<br>One page.</h2>
+<p class="section-body reveal">Add the stock you hold in any private company. Flush turns it into a living portfolio: current value, vesting progress, and every date that matters.</p>
+<div class="mock-frame reveal" id="mockFrame" style="max-width:880px">
 <div class="mock-bar">
 <div class="mock-dot" style="background:#ff5f57"></div>
 <div class="mock-dot" style="background:#febc2e"></div>
 <div class="mock-dot" style="background:#28c840"></div>
 <div class="mock-url">flushapp.com/portfolio</div>
 </div>
-<div class="mock-body">
-<div class="mock-total-lbl">Total paper value</div>
-<div class="mock-total" id="mockTotal" data-target="343000">$0</div>
-<div class="mock-total-sub">3 companies · updated from each latest round</div>
+<div class="app-shell">
+<aside class="app-side">
+<div class="as-logo"><svg width="16" height="11" viewBox="0 0 56 32" fill="none"><path d="M2 22 L8 22 L11 10 L15 26 L19 14 L22 20 L26 6 L30 26 L34 16 L37 22 L54 22" stroke="#0f0f0e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg><span>flush</span></div>
+<div class="as-nav active">Portfolio</div>
+<div class="as-nav">Exit simulator</div>
+</aside>
+<div class="app-main">
+<div class="app-top"><span class="app-title">Portfolio</span><button class="ab-ghost" style="margin-left:auto">&#10022; Ask Flush</button><button class="ab-solid">+ Add holding</button></div>
+<div class="hold-head"><span class="hold-title">Holdings</span><span class="hold-tabs"><span class="ht active">All<span>12</span></span><span class="ht">Investments<span>3</span></span><span class="ht">Options and grants<span>9</span></span></span><button class="ab-ghost" style="margin-left:auto">&#8593; Upload document</button></div>
+<div class="tbl-head"><span>Company</span><span>Type</span><span>Holding</span><span style="text-align:right">Est. value</span><span>Status</span></div>
 
-<div class="pos-row">
-<div class="pos-logo" style="background:linear-gradient(135deg,#f97316,#e11d48)">A</div>
-<div><div class="pos-name">Archon Labs</div><div class="pos-sub">12,000 stock options · you can buy at $0.42</div></div>
-<div class="pos-val"><div class="pos-val-num">$138,000</div><div class="pos-val-sub">cost to buy $5,040</div></div>
+<div class="hrow pos-row">
+<div class="hco"><div class="hlogo" style="background:linear-gradient(135deg,#f97316,#e11d48)">A</div><div style="min-width:0"><div class="hname">Archon Labs</div><div class="hsub">$0.42 strike &middot; expires in 34 days</div></div></div>
+<span class="tbadge">NSO</span>
+<div class="hhold"><b>12,000 / 12,000</b><div class="hbar"><i data-fill="100"></i></div>100% vested</div>
+<div class="hval">$138,000<span>cost to buy $5,040</span></div>
+<span class="schip expiring">Expiring</span>
 </div>
-<div class="pos-row">
-<div class="pos-logo" style="background:linear-gradient(135deg,#6366f1,#0ea5e9)">D</div>
-<div><div class="pos-name">Driftwork</div><div class="pos-sub">$25,000 SAFE · angel check, 2024</div></div>
-<div class="pos-val"><div class="pos-val-num">$85,000</div><div class="pos-val-sub">at the latest round</div></div>
+
+<div class="hrow pos-row">
+<div class="hco"><div class="hlogo" style="background:linear-gradient(135deg,#6366f1,#0ea5e9)">N</div><div style="min-width:0"><div class="hname">Northpeak</div><div class="hsub">RSUs &middot; granted Mar 2025</div></div></div>
+<span class="tbadge">RSU</span>
+<div class="hhold"><b>4,000 / 5,000</b><div class="hbar"><i data-fill="80"></i></div>80% vested</div>
+<div class="hval">$96,000<span>at the latest round</span></div>
+<span class="schip vesting">Vesting</span>
 </div>
-<div class="pos-row">
-<div class="pos-logo" style="background:linear-gradient(135deg,#10b981,#84cc16)">N</div>
-<div><div class="pos-name">NotionPath</div><div class="pos-sub">Advisory shares · 1% vesting monthly</div></div>
-<div class="pos-val"><div class="pos-val-num">$120,000</div><div class="pos-val-sub">62% vested</div></div>
+
+<div class="hrow pos-row">
+<div class="hco"><div class="hlogo" style="background:linear-gradient(135deg,#8b5cf6,#06b6d4)">D</div><div style="min-width:0"><div class="hname">Driftwork</div><div class="hsub">$25,000 SAFE &middot; angel check, 2024</div></div></div>
+<span class="tbadge">SAFE</span>
+<div class="hhold"><b>Converts at the next round</b>20% discount</div>
+<div class="hval">$85,000<span>at the latest round</span></div>
+<span class="schip held">Held</span>
+</div>
+
+<div class="hrow pos-row">
+<div class="hco"><div class="hlogo" style="background:linear-gradient(135deg,#10b981,#84cc16)">B</div><div style="min-width:0"><div class="hname">Basalt</div><div class="hsub">Advisory shares &middot; granted Feb 2025</div></div></div>
+<span class="tbadge">RSA</span>
+<div class="hhold"><b>3% of the company</b><div class="hbar"><i data-fill="62"></i></div>62% vested</div>
+<div class="hval">n/a<span>no round yet</span></div>
+<span class="schip vesting">Vesting</span>
+</div>
+
+<div class="hrow pos-row" style="border-bottom:none">
+<div class="hco"><div class="hlogo" style="background:linear-gradient(135deg,#0f172a,#64748b)">L</div><div style="min-width:0"><div class="hname">Lanternfield</div><div class="hsub">Advisory shares &middot; granted Oct 2024</div></div></div>
+<span class="tbadge">RSA</span>
+<div class="hhold"><b>2% of the company</b><div class="hbar"><i data-fill="100"></i></div>100% vested</div>
+<div class="hval">n/a<span>no round yet</span></div>
+<span class="schip vested">Fully vested</span>
 </div>
 
 <div class="mock-alert" id="mockAlert">
-<div class="mock-alert-ico">⚠️</div>
+<div class="mock-alert-ico">&#9888;&#65039;</div>
 <div>
 <div class="mock-alert-title">Archon Labs stock expires in 34 days</div>
 <div class="mock-alert-sub">Buy it for $5,040 or lose it. Flush has been warning you since day 90.</div>
 </div>
-<button class="mock-alert-btn">See the math →</button>
+<button class="mock-alert-btn">See the math &#8594;</button>
 </div>
 </div>
 </div>
+</div>
+<p class="mock-note reveal">The real Flush interface, shown with an example portfolio. Companies are fictional.</p>
 </section>
 
 <!-- FEATURE TRIO -->
@@ -360,17 +435,32 @@ nav{padding:0 20px}
 <section id="simulator">
 <div class="section-eyebrow reveal">The screenshot feature</div>
 <h2 class="section-headline reveal">What is your number<br>if they sell?</h2>
-<p class="section-body reveal">Pick an exit. Flush does the math on your actual shares: what you would pay to buy them, and what you would walk away with.</p>
-<div class="sim-card reveal">
+<p class="section-body reveal">Pick an exit. Flush runs your actual shares: the cost to buy them, the tax, and what actually lands in your pocket.</p>
+<div class="mock-frame reveal" id="simFrame" style="max-width:720px">
+<div class="mock-bar">
+<div class="mock-dot" style="background:#ff5f57"></div>
+<div class="mock-dot" style="background:#febc2e"></div>
+<div class="mock-dot" style="background:#28c840"></div>
+<div class="mock-url">flushapp.com/simulator</div>
+</div>
+<div class="app-main" style="padding:20px 24px 22px">
+<div class="app-top"><span class="app-title">Exit simulator</span><span class="ab-ghost" style="margin-left:auto">&#8634; Reset prices</span></div>
+<div class="sim-head">Estimated take home if Archon Labs exits at <b id="simExitLbl">$30M</b></div>
+<div class="sim-big" id="simOut">$110,160</div>
+<div class="sim-bar"><i id="simBarFill"></i></div>
+<div class="sim-legend">
+<span><i class="sim-dot" style="background:var(--accent)"></i>Take home <b id="simTake">$110,160</b></span>
+<span><i class="sim-dot" style="background:var(--border)"></i>Tax <b id="simTax">$51,840</b> at 32% income</span>
+<span>Gross <b id="simGross">$162,000</b></span>
+</div>
 <div class="sim-lbl">If Archon Labs sells for</div>
 <div class="sim-chips" id="simChips">
-<button class="sim-chip active" data-exit="30" data-val="162000">$30M</button>
-<button class="sim-chip" data-exit="100" data-val="540000">$100M</button>
-<button class="sim-chip" data-exit="500" data-val="2700000">$500M</button>
+<button class="sim-chip active" data-label="$30M" data-val="162000">$30M</button>
+<button class="sim-chip" data-label="$100M" data-val="540000">$100M</button>
+<button class="sim-chip" data-label="$500M" data-val="2700000">$500M</button>
 </div>
-<div class="sim-out-lbl">Your 12,000 shares are worth</div>
-<div class="sim-out" id="simOut">$162,000</div>
-<div class="sim-out-sub">after your $5,040 cost to buy · before taxes</div>
+<div class="sim-fine">12,000 shares at a $0.42 strike. Gross is after the $5,040 cost to buy. NSO gains use the income tax rate. Illustrative only, not tax advice.</div>
+</div>
 </div>
 </section>
 
@@ -560,38 +650,52 @@ const revealObserver = new IntersectionObserver(entries => {
 }, { rootMargin: '0px 0px -60px 0px', threshold: 0.05 });
 document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
 
-// Portfolio mockup: total counts up, rows stagger, alert lands last
+// Portfolio mockup: rows stagger in, vesting bars fill, the alert lands last
 const mockFrame = document.getElementById('mockFrame');
 let mockPlayed = false;
 function playMock(){
   if (mockPlayed) return;
   mockPlayed = true;
-  const total = document.getElementById('mockTotal');
   const rows = mockFrame.querySelectorAll('.pos-row');
   const alert = document.getElementById('mockAlert');
+  const fills = mockFrame.querySelectorAll('.hbar i');
   if (prefersReduced) {
-    total.textContent = '$343,000';
     rows.forEach(r => r.classList.add('in'));
+    fills.forEach(f => f.style.width = f.getAttribute('data-fill') + '%');
     alert.classList.add('in');
     return;
   }
-  countUp(total, parseInt(total.getAttribute('data-target'), 10), 1000);
-  rows.forEach((row, i) => setTimeout(() => row.classList.add('in'), 450 + i * 160));
-  setTimeout(() => alert.classList.add('in'), 1150);
+  rows.forEach((row, i) => setTimeout(() => {
+    row.classList.add('in');
+    row.querySelectorAll('.hbar i').forEach(f => setTimeout(() => { f.style.width = f.getAttribute('data-fill') + '%'; }, 150));
+  }, 350 + i * 150));
+  setTimeout(() => alert.classList.add('in'), 1250);
 }
 const mockObserver = new IntersectionObserver(entries => {
   entries.forEach(e => { if (e.isIntersecting) { playMock(); mockObserver.unobserve(e.target); } });
-}, { threshold: 0.3 });
+}, { threshold: 0.2 });
 if (mockFrame) mockObserver.observe(mockFrame);
 
-// Exit simulator
+// Exit simulator: chips recompute gross, tax and take home
 const simChips = document.querySelectorAll('.sim-chip');
 const simOut = document.getElementById('simOut');
+const fmt = n => '$' + n.toLocaleString('en-US');
+function setSim(chip){
+  const gross = parseInt(chip.getAttribute('data-val'), 10);
+  const tax = Math.round(gross * 0.32);
+  const take = gross - tax;
+  document.getElementById('simExitLbl').textContent = chip.getAttribute('data-label');
+  document.getElementById('simTake').textContent = fmt(take);
+  document.getElementById('simTax').textContent = fmt(tax);
+  document.getElementById('simGross').textContent = fmt(gross);
+  document.getElementById('simBarFill').style.width = Math.round(take / gross * 100) + '%';
+  countUp(simOut, take, 650);
+}
 simChips.forEach(chip => {
   chip.addEventListener('click', () => {
-    simChips.forEach(c => c.classList.remove('active'));
+    simChips.forEach(x => x.classList.remove('active'));
     chip.classList.add('active');
-    countUp(simOut, parseInt(chip.getAttribute('data-val'), 10), 650);
+    setSim(chip);
   });
 });
 </script>
